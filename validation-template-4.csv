@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,5172.6,5172.6,PASS,Impact recomputed row by row with a loop; matches vectorised result
+T02,Missing or empty input,2.0,2.0,PASS,Synthetic 3 rows with 1 missing unit_price; row dropped and no crash
+T03,Constraint violation,1.0,1.0,PASS,"Synthetic rows with negative quantity, zero price and returned=5; only the valid row kept"
